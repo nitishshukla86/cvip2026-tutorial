@@ -49,6 +49,9 @@ header{position:relative;padding:150px 0 40px;text-align:center}
 @keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(40px,26px) scale(1.08)}}
 @media(prefers-reduced-motion:reduce){.blob{animation:none}}
 header h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.12;font-weight:700;letter-spacing:-.02em;max-width:940px;margin:0 auto 10px}
+.hero-logos{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 28px;margin:24px auto 18px}
+.hero-logos img{display:block;width:var(--logo-width);max-width:100%;height:auto}
+@media(max-width:560px){.hero-logos{column-gap:16px}.hero-logos img{width:calc(var(--logo-width) * .8)}}
 .sub{font-size:clamp(1rem,2vw,1.18rem);color:var(--ink-soft);max-width:760px;margin:14px auto 30px}
 .sub b{color:var(--ink)}
 .authors{font-size:1.06rem;font-weight:500;color:var(--ink);margin:0 0 6px}
@@ -170,6 +173,11 @@ pre .c{color:#8b9bb4}
 
 <header><div class="blobs" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
   <h1>Efficient Multi-Image VLMs and MLLM Representations for Facial Demorphing</h1>
+  <div class="hero-logos">
+    <img src="assets/logo-msu.png" alt="Michigan State University" width="2400" height="268" style="--logo-width:230px">
+    <img src="assets/logo-iprobe.png" alt="iPRoBe Lab" width="579" height="145" style="--logo-width:142px">
+    <img src="assets/logo-cvip2026.png" alt="CVIP 2026" width="1770" height="364" style="--logo-width:174px">
+  </div>
   <p class="sub">A tutorial at <b>CVIP 2026</b>, NIT Calicut, <b>December 9, 2026</b>.
   Tutorial materials include slides, code, and notebooks that run on a CPU.</p>
   <p class="authors">Nitish Shukla &nbsp; Arun Ross</p>
