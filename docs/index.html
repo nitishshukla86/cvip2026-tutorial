@@ -182,12 +182,6 @@ pre .c{color:#8b9bb4}
   </div>
 </header>
 
-<div class="tiles four">
-  <div class="tile"><div class="n">2</div><div class="k">tutorials</div><div class="f">slides and a notebook each</div></div>
-  <div class="tile"><div class="n">CPU</div><div class="k">only</div><div class="f">no GPU needed</div></div>
-  <div class="tile"><div class="n">1</div><div class="k">environment</div><div class="f"><code>uv sync</code> sets up both</div></div>
-  <div class="tile"><div class="n">~2.5 GB</div><div class="k">models</div><div class="f">downloaded once</div></div>
-</div>
 
 <div class="part" id="sieve">Part 1</div>
 <h2>Efficient Multi-Image VLMs: token compression under a fixed budget</h2>
@@ -227,6 +221,7 @@ face-matcher geometry, and can be steered with the prompt.</p>
   <a href="https://github.com/nitishshukla86/cvip2026-tutorial/blob/main/slides/MLLM_demorphing_tutorial.pdf">Slides (PDF)</a>
   <a href="https://github.com/nitishshukla86/cvip2026-tutorial/raw/main/slides/MLLM_demorphing_tutorial.pptx">Slides (PPTX)</a>
   <a href="https://nbviewer.org/github/nitishshukla86/cvip2026-tutorial/blob/main/notebooks/Demorphing_handson.executed.ipynb">Notebook</a>
+  <a href="https://arxiv.org/abs/2605.25442">Paper</a>
 </div>
 
 <h2 id="handson">Hands-on setup</h2>
@@ -246,14 +241,19 @@ uv run python -m demorph_lab.download
 
 <span class="c"># 4. open the notebooks</span>
 uv run jupyter lab</pre>
-<div class="note"><b>Hardware.</b> 8 GB of RAM is enough and 16 GB is comfortable. The notebooks are in
-<code>notebooks/</code>; executed copies with every output are next to them.</div>
 
 <h2 id="cite">Citation</h2>
 <pre>@article{sieve,
   title   = {SIEVE: Preserving Cross-Image Evidence via Depth-Aware Token Compression},
   author  = {Nitish Shukla and Surgan Jandial and Nhat-Tan Bui and Arun Ross},
   journal = {arXiv preprint arXiv:2611.00351},
+  year    = {2026}
+}
+
+@article{shukla2026demorphing,
+  title   = {Enhancing Single-Image Facial Demorphing using Multimodal Large Language Models},
+  author  = {Nitish Shukla and Arun Ross},
+  journal = {arXiv preprint arXiv:2605.25442},
   year    = {2026}
 }</pre>
 
