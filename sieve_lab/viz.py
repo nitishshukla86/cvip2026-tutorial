@@ -72,48 +72,6 @@ def stage_maps(res, images):
     plt.tight_layout(); plt.show()
 
 
-def final_owner(res):
-    """For every token entering the first stage, the index (into the last stage's survivors) of the
-    final token it was merged into, following the merges through every stage."""
-    st = res["stages"]
-    pos = np.arange(len(st[0]["owner"]))
-    for s in st:
-        kp, dr = s["keep"].numpy(), s["drop"].numpy()
-        mp = np.zeros(len(s["owner"]), int)
-        mp[kp] = np.arange(len(kp))
-        mp[dr] = s["merge_tgt"].numpy() if s.get("merge_tgt") is not None else -1
-        pos = np.where(pos >= 0, mp[np.clip(pos, 0, None)], -1)
-    return pos
-
-
-def merge_map(res, images):
-    """Colour each token entering the decoder by the final token that absorbed it (outlined in white:
-    the token that survived every stage). Black: removed without merging."""
-    st = res["stages"]
-    if not st or st[0].get("merge_tgt") is None:
-        print("this method does not merge"); return
-    s0, last = st[0], st[-1]
-    own, crd = s0["owner"].numpy(), s0["coords"].numpy()
-    lab = final_owner(res)
-    kp_last = last["keep"].numpy()
-    surv = {(int(o), *np.round(c, 3)) for o, c in zip(last["owner"].numpy()[kp_last], last["coords"].numpy()[kp_last])}
-    cmap = plt.get_cmap("tab10")
-    pal = np.array([cmap(j % 10)[:3] for j in range(len(kp_last))])
-    N = len(images)
-    fig, axes = plt.subplots(1, N, figsize=(3.1 * N, 3.1), squeeze=False)
-    for i in range(N):
-        t, sel = res["toks"][i], own == i
-        ax = axes[0, i]; ax.imshow(_resized(images[i], t)); ax.set_xticks([]); ax.set_yticks([])
-        rects, _ = _cells(crd[sel], t["grid"])
-        for (x, y, w, h), l, c in zip(rects, lab[sel], crd[sel]):
-            ax.add_patch(Rectangle((x, y), w, h, color=pal[l] if l >= 0 else "black", alpha=0.6, lw=0))
-            if (i, *np.round(c, 3)) in surv:
-                ax.add_patch(Rectangle((x, y), w, h, fill=False, ec="white", lw=1.8))
-        ax.set_title(f"image {i + 1}: {int(sel.sum())} tokens -> {last['kept_per_img'][i]}", color=IMG[i % 4])
-    plt.suptitle("each colour is one final token and the cells averaged into it (always from the same image)", y=1.02)
-    plt.tight_layout(); plt.show()
-
-
 def attention_maps(im, t, maps, mask_cells=None, layers=None):
     layers = layers or sorted(maps)
     fig, axes = plt.subplots(1, len(layers) + 1, figsize=(2.2 * (len(layers) + 1), 2.4))

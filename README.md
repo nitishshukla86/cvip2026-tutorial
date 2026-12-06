@@ -7,7 +7,7 @@ Two tutorials, one environment, everything on a CPU.
 | Token Compression for Multi-Image Vision-Language Models (SIEVE) | `slides/SIEVE_tutorial.pptx` | `notebooks/SIEVE_handson.ipynb` |
 | MLLM Representations for Facial Demorphing | `slides/MLLM_demorphing_tutorial.pptx` | `notebooks/Demorphing_handson.ipynb` |
 
-Each notebook follows its slides section by section. The `.executed.ipynb` copies hold every output, as run on a CPU.
+Each notebook follows its slides section by section. The multi-image notebook runs compression baselines and presents SIEVE comparisons using recorded results. The `.executed.ipynb` copies also show the outputs of the runnable exercises.
 
 ## 1. Setup (Linux, x86-64)
 
@@ -23,7 +23,7 @@ cd sieve_lab_tutorial && uv sync
 ```
 
 ```bash
-# 3. download the models once: Qwen3.5-0.8B for SIEVE (~1.7 GB), demorphing models (~0.8 GB)
+# 3. download the models once: Qwen3.5-0.8B for the compression baselines (~1.7 GB), demorphing models (~0.8 GB)
 uv run hf download Qwen/Qwen3.5-0.8B
 uv run python -m demorph_lab.download
 ```
@@ -38,7 +38,7 @@ uv run jupyter lab
 ```
 slides/          both decks (.pptx and .pdf)
 notebooks/       SIEVE_handson.ipynb, Demorphing_handson.ipynb (+ executed copies)
-sieve_lab/       Qwen3.5-0.8B as a step-by-step decoder; token-reduction methods; SIEVE
+sieve_lab/       Qwen3.5-0.8B as a step-by-step decoder; token-reduction baselines
 demorph_lab/
   faces.py       bundled faces, FFHQ alignment, display
   arcface.py     ArcFace IR-101 face matcher (threshold 0.2316 at 0.1% FMR)
@@ -55,7 +55,7 @@ data/
     outputs/     saved demorpher outputs for the steering and metrics examples
     models/      U-Net, ArcFace IR-101, dlib landmarks (step 3 downloads them from Hugging Face and dlib.net)
     paper_numbers.json
-results/         SIEVE sweep over all bundled questions
+results/         recorded token-compression benchmark results
 tools/           notebook builder and SIEVE data tools
 docs/            the tutorial website (GitHub Pages)
 ```

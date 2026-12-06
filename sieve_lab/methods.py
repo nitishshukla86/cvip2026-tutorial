@@ -6,10 +6,10 @@ returns a dict with up to three keys:
     pre       how each image is reduced before the decoder: "pool", "visionzip", "divprune", "random"
     frac      the fraction of each image's tokens that `pre` keeps
     schedule  a list of stages, each applied after one decoder layer:
-              {layer, keep, scorer: last|raters|random, alloc: global|uniform, merge: None|similar|recycle}
+              {layer, keep, scorer: last|raters, alloc: global|uniform, merge: None|recycle}
 
 or None when no schedule of that shape can meet the budget. The prefill loop (sieve_lab.loop) runs
-any such dict. Single-image methods (VisionZip, DivPrune, FastV, PyramidDrop, SparseVLM) and SIEVE
+any such dict. Single-image methods (VisionZip, DivPrune, FastV, PyramidDrop, SparseVLM)
 are all written this way, at a matched *depth-averaged* budget (sieve_lab.budget).
 """
 import math
@@ -142,18 +142,6 @@ def allocate(scores_by_img, total, mode, floor=4):
     return q.tolist()
 
 
-def merge_similar(h_keep, h_drop, w_keep, w_drop, same):
-    """Fold each removed token into its most cosine-similar survivor *from the same image*, as a
-    score-weighted average. Returns (merged survivors, target index of each removed token)."""
-    sim = F.normalize(h_drop.float(), dim=-1) @ F.normalize(h_keep.float(), dim=-1).T
-    tgt = sim.masked_fill(~same, float("-inf")).argmax(1)
-    acc = h_keep.float() * w_keep[:, None]
-    wk = w_keep.clone()
-    acc.index_add_(0, tgt, h_drop.float() * w_drop[:, None])
-    wk.index_add_(0, tgt, w_drop)
-    return (acc / wk[:, None].clamp(min=1e-12)).to(h_keep.dtype), tgt
-
-
 def recycle_clusters(h_drop, score_drop, n_out, frac=0.3):
     """SparseVLM's token recycling: the top `frac` of removed tokens by score, clustered around the
     n_out highest-scoring ones and averaged. Returns (merged [n_out, D], local index of each centre)."""
@@ -207,19 +195,6 @@ def snap_layers(layers, full):
     return out
 
 
-def place_stages(first, L, S, mode="late"):
-    """Layers for S stages. late (SIEVE): the first at `first`, the rest in the second half.
-    early: all in the first half. even: spread evenly over the remaining depth."""
-    span = L - first
-    if mode == "even":
-        return [first + (j * span) // S for j in range(S)]
-    if mode == "early":
-        return [first + (j * span) // (2 * S) for j in range(S)]
-    if mode == "late":
-        return [first] + [first + span // 2 + (j * span) // (2 * S) for j in range(1, S)]
-    raise ValueError(mode)
-
-
 # ============================================================================ methods
 def full():
     """No reduction."""
@@ -263,39 +238,6 @@ def sparsevlm(frac, L, full_layers):
     return f
 
 
-def sieve(frac, L, full_layers, first=2, smin=2, smax=4, gamma=0.5, alpha=2.0, beta=0.75, qmin=4,
-          pre="pool", alloc="uniform", merge="similar", placement="late", scorer="last", stages=None):
-    """SIEVE. Each knob is one of the paper's design choices, so every ablation is one argument away.
-
-      pre="pool"        pool each image to m = min(alpha * frac, beta) * n tokens before the decoder (None: off)
-      S(N)              number of stages, clip(N, smin, smax)
-      placement="late"  first stage after `first`, the rest in the second half of the decoder
-      gamma             keep counts fall as k_j = k_1 * gamma^(j-1); k_1 is solved so the depth average is frac * n
-      alloc="uniform"   equal quota per image at every stage (at least qmin); "global" = one top-k over all images
-      merge="similar"   fold each removed token into its most similar survivor of the same image (None: drop it)
-      scorer="last"     rank by the last prompt token's attention ("random" is the control)
-    """
-    def f(n, N):
-        S = max(smin, min(N, smax))
-        st = stages or snap_layers(place_stages(first, L, S, placement), full_layers)
-        m = int(min(alpha * frac, beta) * n) if pre else n
-        c = solve_schedule(m, L, st, frac * n, ratio=gamma)
-        if not c:
-            return None
-        sch = []
-        for l, x in zip(st, c):
-            s = {"layer": l, "keep": x, "alloc": alloc, "qmin": qmin}
-            s.update({"random": True} if scorer == "random" else {"scorer": scorer})
-            if merge:
-                s["merge"] = merge
-            sch.append(s)
-        spec = {"schedule": sch}
-        if pre:
-            spec.update({"pre": pre, "frac": m / n})
-        return spec
-    return f
-
-
 def todre(frac, L, drop_layer=20):
     """ToDRE (ECCV 2026): max-sum diverse subset before the decoder, then every visual token dropped
     after `drop_layer` (their layer 27 of 32, scaled to 20 of 24). With nothing kept after the drop,
@@ -329,5 +271,5 @@ def baselines(frac, L, full_layers):
 
 
 def all_methods(frac, L, full_layers):
-    """Full model, every single-image baseline, and SIEVE, at the same budget."""
-    return {"full": full(), **baselines(frac, L, full_layers), "sieve": sieve(frac, L, full_layers)}
+    """Full model, and every compression baseline, at the same budget."""
+    return {"full": full(), **baselines(frac, L, full_layers)}

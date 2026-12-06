@@ -8,12 +8,12 @@ import time
 
 import torch
 
-from .methods import allocate, merge_similar, recycle_clusters, reduce_image
+from .methods import allocate, recycle_clusters, reduce_image
 
 
 def scores(m, li, h_in, owner, pos, scorer):
     """Attention each alive visual token receives at softmax layer li, normalised to sum to 1.
-    last:   from the final prompt token (FastV, PyramidDrop, SIEVE)
+    last:   from the final prompt token (FastV, PyramidDrop)
     raters: from the question tokens that attend to vision more than average (SparseVLM)"""
     img = torch.nonzero(owner >= 0).squeeze(1)
     T = h_in.shape[1]
@@ -50,7 +50,7 @@ def prepare(m, images, question, spec, prefix=""):
 
 
 @torch.no_grad()
-def prefill(m, emb, owner, coords, schedule=(), record=(), seed=0):
+def prefill(m, emb, owner, coords, schedule=(), record=()):
     """Run every decoder layer over the prompt, applying `schedule`.
 
     record: softmax layers at which to store the last prompt token's attention over the visual tokens
@@ -60,7 +60,6 @@ def prefill(m, emb, owner, coords, schedule=(), record=(), seed=0):
     cache = m.new_cache()
     h, pos = emb, torch.arange(emb.shape[1])
     per_layer, seq_len, log, att = [], [], [], {}
-    gen = torch.Generator().manual_seed(seed)
     ids = sorted(set(owner[owner >= 0].tolist()))
     for li in range(m.L):
         h_in = h
@@ -82,8 +81,7 @@ def prefill(m, emb, owner, coords, schedule=(), record=(), seed=0):
         n_alive, keep_total = img.numel(), min(st["keep"], img.numel())
         if keep_total >= n_alive:
             continue
-        score = (torch.rand(n_alive, generator=gen) if st.get("random")
-                 else scores(m, li, h_in, owner, pos, st.get("scorer", "last")).float())
+        score = scores(m, li, h_in, owner, pos, st.get("scorer", "last")).float()
         n_rec = max(1, round(0.1 * keep_total)) if st.get("merge") == "recycle" else 0
         keep_total -= n_rec
         io = owner[img]
@@ -99,12 +97,7 @@ def prefill(m, emb, owner, coords, schedule=(), record=(), seed=0):
                      kept_per_img=[int((io[keep] == k).sum()) for k in ids], score=score.clone(),
                      owner=io.clone(), coords=coords[img].clone(), keep=keep.clone(), drop=drop.clone())
         extra = torch.zeros(0, dtype=torch.long)
-        if st.get("merge") == "similar" and dg.numel():
-            same = (owner[dg][:, None] == owner[kg][None, :]).to(h.device)
-            dv = lambda x: (x + 1e-6).to(h.device)
-            h[0, kg], tgt = merge_similar(h[0, kg], h[0, dg], dv(score[keep]), dv(score[drop]), same)
-            entry["merge_tgt"] = tgt.cpu()
-        elif n_rec and dg.numel():
+        if n_rec and dg.numel():
             merged, centres = recycle_clusters(h[0, dg], score[drop], n_rec)
             extra = dg[centres]; h[0, extra] = merged
         log.append(entry)

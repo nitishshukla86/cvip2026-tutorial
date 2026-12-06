@@ -1,4 +1,4 @@
-"""Every method on every bundled question at B = 1/16 and 1/4 (resumable). Writes results/sweep_<set>.jsonl.
+"""Compression baselines on every bundled question at B = 1/16 and 1/4 (resumable). Writes results/sweep_<set>.jsonl.
 
   uv run python tools/sweep.py multi --threads 24
 """
@@ -23,7 +23,7 @@ jobs = [("full", 1.0, methods.full())]
 jobs += [(k, 1 / 16, v) for k, v in methods.all_methods(1 / 16, m.L, m.full).items() if k != "full"]
 # at 1/4, the methods the paper reports there on this model
 jobs += [(k, 1 / 4, v) for k, v in methods.all_methods(1 / 4, m.L, m.full).items()
-         if k in ("visionzip", "fastv", "pdrop", "sparsevlm", "sieve")]
+         if k in ("visionzip", "fastv", "pdrop", "sparsevlm")]
 with open(fn, "a") as f:
     for it in items:
         ims = it["load"]()
