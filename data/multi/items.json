@@ -1,0 +1,1494 @@
+[
+ {
+  "id": "mantis_6",
+  "source": "Mantis-Eval",
+  "split_index": 6,
+  "category": "number of objects",
+  "images": [
+   "img/m006_0.jpg",
+   "img/m006_1.jpg",
+   "img/m006_2.jpg"
+  ],
+  "question": "How many white compact car running is there in all images?\n(A) One\n(B) Two\n(C) Three\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_91",
+  "source": "Mantis-Eval",
+  "split_index": 91,
+  "category": "Complex Reasoning",
+  "images": [
+   "img/m091_0.jpg",
+   "img/m091_1.jpg"
+  ],
+  "question": "Which sales event would you want to go to considering the discount?\n(A) First\n(B) Second\n(C) cannot decide\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_110",
+  "source": "Mantis-Eval",
+  "split_index": 110,
+  "category": "Difference Description",
+  "images": [
+   "img/m110_0.jpg",
+   "img/m110_1.jpg"
+  ],
+  "question": "What item is present in the second image but not in the first image\n(A) Scissor\n(B) Bowl\n(C) Desk\n(D) Utensil\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_213",
+  "source": "Mantis-Eval",
+  "split_index": 213,
+  "category": "environmental context of objects",
+  "images": [
+   "img/m213_0.jpg",
+   "img/m213_1.jpg"
+  ],
+  "question": "Which image depicts a more urban environment?\n(A) Image 1\n(B) Image 2\n(C) Hard to tell\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_123",
+  "source": "Mantis-Eval",
+  "split_index": 123,
+  "category": "Difference Description",
+  "images": [
+   "img/m123_0.jpg",
+   "img/m123_1.jpg"
+  ],
+  "question": "What items are present in both images?\n(A) Toy Doll\n(B) Hand bag\n(C) Table\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_11",
+  "source": "Mantis-Eval",
+  "split_index": 11,
+  "category": "economic or social status indicators in images",
+  "images": [
+   "img/m011_0.jpg",
+   "img/m011_1.jpg"
+  ],
+  "question": "In  and , which image shows a more economically advanced place?\n(A) Image 1 is more developed\n(B) Image 2 is more developed\n(C) No, both images are same developed\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_73",
+  "source": "Mantis-Eval",
+  "split_index": 73,
+  "category": "recognizing similarity",
+  "images": [
+   "img/m073_0.jpg",
+   "img/m073_1.jpg"
+  ],
+  "question": "What's the similarity of the contents between the two images?\n(A) They are both on the grass\n(B) They both on the wooden floor\n(C) There is a yellow fruit in both images\n(D) All the fruits are green in both images\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_147",
+  "source": "Mantis-Eval",
+  "split_index": 147,
+  "category": "Common Sense",
+  "images": [
+   "img/m147_0.jpg",
+   "img/m147_1.jpg"
+  ],
+  "question": "Identify the common trait between a  and\n(A) Both use ultraviolet light to cook food\n(B) Both heat food evenly throughout\n(C) Both can be used to grill food\n(D) Both use thermal energy to cook food\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "D"
+ },
+ {
+  "id": "mantis_141",
+  "source": "Mantis-Eval",
+  "split_index": 141,
+  "category": "Common Sense",
+  "images": [
+   "img/m141_0.jpg",
+   "img/m141_1.jpg"
+  ],
+  "question": "Identify the common trait between  and\n(A) Both are double-stranded helices\n(B) Both contain the sugar ribose\n(C) Both can carry genetic information\n(D) Both are synthesized by ribosomes\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_118",
+  "source": "Mantis-Eval",
+  "split_index": 118,
+  "category": "Logical Reasoning",
+  "images": [
+   "img/m118_0.jpg",
+   "img/m118_1.jpg",
+   "img/m118_2.jpg"
+  ],
+  "question": "What items are present in exactly 2 images? (Items are not necessarily the be together in the same image, we only care about the individual counts of each item)\n(A) only Flowers appear twice\n(B) only Hands appear twice\n(C) Floor\n(D) Flowers and hand both appear twice\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "D"
+ },
+ {
+  "id": "mantis_85",
+  "source": "Mantis-Eval",
+  "split_index": 85,
+  "category": "Logical Reasoning",
+  "images": [
+   "img/m085_0.jpg",
+   "img/m085_1.jpg"
+  ],
+  "question": "Do we have the same number and same type of item in both images?\nA: Same number and same type of item\nB: Same number but different type of item\nC: Different number but same type of item\nD: Different number and different type of item\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_139",
+  "source": "Mantis-Eval",
+  "split_index": 139,
+  "category": "Common Sense",
+  "images": [
+   "img/m139_0.jpg",
+   "img/m139_1.jpg"
+  ],
+  "question": "What is a similarity between  and ?\n(A) Feathers\n(B) Ability to fly\n(C) They are both mammalian\n(D) Beaks\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_102",
+  "source": "Mantis-Eval",
+  "split_index": 102,
+  "category": "Difference Description",
+  "images": [
+   "img/m102_0.jpg",
+   "img/m102_1.jpg"
+  ],
+  "question": "Do the two images have the same type of item, and are they the same color?\nA: same color and same type of item\nB: same color but different type of item\nC: different color but same type of item\nD: different color and different type of item\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_166",
+  "source": "Mantis-Eval",
+  "split_index": 166,
+  "category": "Common Sense",
+  "images": [
+   "img/m166_0.jpg",
+   "img/m166_1.jpg"
+  ],
+  "question": "In terms of energy production, how does  compare to ?\nA) Image 1 generates more air pollution\nB) image 2 is more efficient\nC) Image 1 is cleaner in terms of carbon emissions\nD) image 2 has lower operational risks\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ")",
+   ")",
+   ")",
+   ")"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_57",
+  "source": "Mantis-Eval",
+  "split_index": 57,
+  "category": "weather conditions in images",
+  "images": [
+   "img/m057_0.jpg",
+   "img/m057_1.jpg",
+   "img/m057_2.jpg"
+  ],
+  "question": "What kind of weather conditions are depicted in each image?\n(A) Image 1 is sunny, Image 2 is cloudy, Image 3 is foggy\n(B) Image 1 is a thunderstorm, Image 2 is a blizzard, Image 3 is a hurricane\n(C) Image 1 is raining, Image 2 is snowing, Image 3 is a tornado\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_146",
+  "source": "Mantis-Eval",
+  "split_index": 146,
+  "category": "Common Sense",
+  "images": [
+   "img/m146_0.jpg",
+   "img/m146_1.jpg"
+  ],
+  "question": "Identify the common trait between  and ?\n(A) Both have a hard, external shell\n(B) Both have eight arms\n(C) Both use jet propulsion as their primary means of locomotion\n(D) Both live exclusively in shallow waters\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_36",
+  "source": "Mantis-Eval",
+  "split_index": 36,
+  "category": "safety considerations in changing object placements",
+  "images": [
+   "img/m036_0.jpg",
+   "img/m036_1.jpg"
+  ],
+  "question": "Is it safe the put the animal in  with the environment with the animal in ?\n(A) yes\n(B) no\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_79",
+  "source": "Mantis-Eval",
+  "split_index": 79,
+  "category": "Difference Description",
+  "images": [
+   "img/m079_0.jpg",
+   "img/m079_1.jpg"
+  ],
+  "question": "Is the spoon the same size in both images?\n(A) yes\n(B) no\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_199",
+  "source": "Mantis-Eval",
+  "split_index": 199,
+  "category": "Flora and fauna",
+  "images": [
+   "img/m199_0.jpg",
+   "img/m199_1.jpg"
+  ],
+  "question": "Can the animals from Image 1 and Image 2 co-exist in the same habitat?\n(A) Yes, they can co-exist in the same habitat\n(B) No, the animals from Image 1 and Image 2 cannot co-exist in the same habitat. The fish in the first image seems to be a type of schooling fish. This type of fish is often found in saltwater or brackish environments. The fish in the second image appears to be a Perch. Perch are freshwater fish\n(C) Not enough information to determine\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_25",
+  "source": "Mantis-Eval",
+  "split_index": 25,
+  "category": "difference description",
+  "images": [
+   "img/m025_0.jpg",
+   "img/m025_1.jpg"
+  ],
+  "question": "Which image shows more bottled wine?\n(A) Image 1\n(B) Image 2\n(C) They are the same\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_175",
+  "source": "Mantis-Eval",
+  "split_index": 175,
+  "category": "Image Reasoning",
+  "images": [
+   "img/m175_0.jpg",
+   "img/m175_1.jpg",
+   "img/m175_2.jpg",
+   "img/m175_3.jpg"
+  ],
+  "question": "Which image best depicts the caption 'Woman making a heart sign in front of a kitchen counter'?\n(A) Image 1\n(B) Image 2\n(C) Image 3\n(D) Image 4\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "D"
+ },
+ {
+  "id": "mantis_71",
+  "source": "Mantis-Eval",
+  "split_index": 71,
+  "category": "sequence understanding",
+  "images": [
+   "img/m071_0.jpg",
+   "img/m071_1.jpg",
+   "img/m071_2.jpg",
+   "img/m071_3.jpg"
+  ],
+  "question": "Here are 3 images showing a object's production process:    Here is a image in my kitchen:  Is the object in the kitchen image produced by the process shown in the first 3 images?\n(A) Yes, because the third image seems to produce a product that looks like the one in the kitchen image\n(B) No, because the third image seems to produce a product that looks different from the one in the kitchen image\n(C) No, because the first 3 images seem to produce a product that is pretty hard and compact, while the one in the kitchen image seems to be soft and fluffy\n(D) Yes, because the first 3 images seem to produce a product that is pretty hard and compact, while the one in the kitchen image seems to be soft and fluffy\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_153",
+  "source": "Mantis-Eval",
+  "split_index": 153,
+  "category": "Common Sense",
+  "images": [
+   "img/m153_0.jpg",
+   "img/m153_1.jpg"
+  ],
+  "question": "What is a common feature between  and ?\n(A) Both were born in the United States\n(B) Both have won the Nobel Prize in Literature\n(C) Both wrote primarily in the genre of tragedy\n(D) Both have works that are considered classics in English literature\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "D"
+ },
+ {
+  "id": "mantis_171",
+  "source": "Mantis-Eval",
+  "split_index": 171,
+  "category": "Image Reasoning",
+  "images": [
+   "img/m171_0.jpg",
+   "img/m171_1.jpg",
+   "img/m171_2.jpg",
+   "img/m171_3.jpg"
+  ],
+  "question": "Which image best depicts the caption 'A stop sign directs pedestrians as a train travels by with a dear on the grass'?\n(A) Image 1\n(B) Image 2\n(C) Image 3\n(D) Image 4\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "D",
+  "boxes": [
+   [
+    [
+     226.304,
+     348.16,
+     267.776,
+     387.584
+    ]
+   ],
+   [
+    [
+     226.304,
+     348.16,
+     265.728,
+     387.584
+    ]
+   ],
+   [
+    [
+     226.304,
+     352.256,
+     267.776,
+     387.584
+    ]
+   ],
+   [
+    [
+     226.304,
+     346.112,
+     269.824,
+     387.584
+    ],
+    [
+     37.376,
+     337.92,
+     160.256,
+     439.808
+    ]
+   ]
+  ],
+  "evidence_note": "stop sign in every image; the deer only in image 4 (Qwen3-VL-8B boxes, curated)"
+ },
+ {
+  "id": "mantis_38",
+  "source": "Mantis-Eval",
+  "split_index": 38,
+  "category": "maintenance and care requirements of objects",
+  "images": [
+   "img/m038_0.jpg",
+   "img/m038_1.jpg",
+   "img/m038_2.jpg"
+  ],
+  "question": "Among ,  and , are the objects shown in each image safe and not fragile?\n(A) Yes, all of them are not fragile\n(B) No, only object in image 3 is not fragle\n(C) No, only object in image 2 is not fragle\n(B) No, only object in image 1 is not fragle\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "B"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_87",
+  "source": "Mantis-Eval",
+  "split_index": 87,
+  "category": "Logical Reasoning",
+  "images": [
+   "img/m087_0.jpg",
+   "img/m087_1.jpg",
+   "img/m087_2.jpg",
+   "img/m087_3.jpg"
+  ],
+  "question": "Which two items from the last 3 images are from the first image?\nA: image 2 and image 3\nB: image 2 and image 4\nC: image 3 and image 4\nD: none of the above\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_26",
+  "source": "Mantis-Eval",
+  "split_index": 26,
+  "category": "common sense",
+  "images": [
+   "img/m026_0.jpg",
+   "img/m026_1.jpg",
+   "img/m026_2.jpg"
+  ],
+  "question": "Among ,  and , which image shows a man cutting the pastry into noodles with a knife?\n(A) Image 1\n(B) Image 2\n(C) Image 3\n(D) None of them\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_19",
+  "source": "Mantis-Eval",
+  "split_index": 19,
+  "category": "language understanding",
+  "images": [
+   "img/m019_0.jpg",
+   "img/m019_1.jpg",
+   "img/m019_2.jpg"
+  ],
+  "question": "Among ,  and , which image shows a entrance of supermarket?\n(A) Image 1\n(B) Image 2\n(C) Image 3\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_95",
+  "source": "Mantis-Eval",
+  "split_index": 95,
+  "category": "Difference Description",
+  "images": [
+   "img/m095_0.jpg",
+   "img/m095_1.jpg"
+  ],
+  "question": "Do we have the same number and same type of item in both images?\nA: same number and same type of item\nB: same number but different type of item\nC: different number but same type of item\nD: different number and different type of item\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_137",
+  "source": "Mantis-Eval",
+  "split_index": 137,
+  "category": "Common Sense",
+  "images": [
+   "img/m137_0.jpg",
+   "img/m137_1.jpg"
+  ],
+  "question": "How does the objects in  differ from the objects in ?\n(A) Color\n(B) Lifespan\n(C) Height\n(D) Seed production\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_160",
+  "source": "Mantis-Eval",
+  "split_index": 160,
+  "category": "Common Sense",
+  "images": [
+   "img/m160_0.jpg",
+   "img/m160_1.jpg"
+  ],
+  "question": "What's the relationship between the  and ?\n(A) The image 1 is a famous image 2 with no inscriptions\n(B) The image 1 was used to decipher image 2\n(C) The Image 2 were used to create the image 1\n(D) There is no known relationship between the two\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_189",
+  "source": "Mantis-Eval",
+  "split_index": 189,
+  "category": "Image Reasoning",
+  "images": [
+   "img/m189_0.jpg",
+   "img/m189_1.jpg",
+   "img/m189_2.jpg",
+   "img/m189_3.jpg"
+  ],
+  "question": "Which image best depicts the caption 'A blonde woman crying while getting her hair styled in front of the mirror'?\n(A) Image 1\n(B) Image 2\n(C) Image 3\n(D) Image 4\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "D"
+ },
+ {
+  "id": "mantis_101",
+  "source": "Mantis-Eval",
+  "split_index": 101,
+  "category": "Difference Description",
+  "images": [
+   "img/m101_0.jpg",
+   "img/m101_1.jpg"
+  ],
+  "question": "Do we have the same number and same type of item in both images?\nA: same number and same type of item\nB: same number but different type of item\nC: different number but same type of item\nD: different number and different type of item\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_128",
+  "source": "Mantis-Eval",
+  "split_index": 128,
+  "category": "Common Sense",
+  "images": [
+   "img/m128_0.jpg",
+   "img/m128_1.jpg"
+  ],
+  "question": "Identify the common trait between  and .?\n(A) Both are gases at room temperature\n(B) Both are good conductors of electricity\n(C) Both are most commonly found in liquid form\n(D) Both have the same density\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_88",
+  "source": "Mantis-Eval",
+  "split_index": 88,
+  "category": "Complex Reasoning",
+  "images": [
+   "img/m088_0.jpg",
+   "img/m088_1.jpg"
+  ],
+  "question": "What is required to turn the first image into the second image?\nA: Flip the bowl on the top\nB: Flip the bowl in the middle\nC: Flip the plate at the bottom\nD: None of the above\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_173",
+  "source": "Mantis-Eval",
+  "split_index": 173,
+  "category": "Image Reasoning",
+  "images": [
+   "img/m173_0.jpg",
+   "img/m173_1.jpg",
+   "img/m173_2.jpg",
+   "img/m173_3.jpg"
+  ],
+  "question": "Which image best depicts the caption 'A child playing with a stuffed action figure toy in the grass'?\n(A) Image 1\n(B) Image 2\n(C) Image 3\n(D) Image 4\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_53",
+  "source": "Mantis-Eval",
+  "split_index": 53,
+  "category": "geographical location",
+  "images": [
+   "img/m053_0.jpg",
+   "img/m053_1.jpg"
+  ],
+  "question": "Based on the environment and architecture, where could the locations in image 1 and image 2 be?\n(A) Image 1 is in Paris, France. Image 2 is in Tokyo, Japan\n(B) Image 1 is in Tokyo, Japan. Image 2 is in Paris, France\n(C) Image 1 is in Hong Kong, China. Image 2 is in Paris, France\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_158",
+  "source": "Mantis-Eval",
+  "split_index": 158,
+  "category": "Common Sense",
+  "images": [
+   "img/m158_0.jpg",
+   "img/m158_1.jpg"
+  ],
+  "question": "What's the relationship between the  and ?\n(A) Teammates on a music band\n(B) Characters in a novel\n(C) Composers from the same era\n(D) Scientists who collaborated on research\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_206",
+  "source": "Mantis-Eval",
+  "split_index": 206,
+  "category": "language understanding",
+  "images": [
+   "img/m206_0.jpg",
+   "img/m206_1.jpg"
+  ],
+  "question": "Can you write a sentence combining the words in the two images?\n(A) Wishing you Happy New Year\n(B) Wishing you Happy Christmas\n(C) Happy Easter\n(D) Happy Mother's Day\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_130",
+  "source": "Mantis-Eval",
+  "split_index": 130,
+  "category": "Common Sense",
+  "images": [
+   "img/m130_0.jpg",
+   "img/m130_1.jpg"
+  ],
+  "question": "Find the difference between  and .?\n(A) Comets are made entirely of ice\n(B) Asteroids are typically closer to the Earth than comets\n(C) Comets develop a visible atmosphere or coma and a tail when they come close to the sun\n(D) Asteroids can become comets, but comets cannot become asteroids\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_150",
+  "source": "Mantis-Eval",
+  "split_index": 150,
+  "category": "Common Sense",
+  "images": [
+   "img/m150_0.jpg",
+   "img/m150_1.jpg"
+  ],
+  "question": "What is a common feature between  and ?\n(A) Both have played for the same club at some point in their careers\n(B) Both have won five Ballon d'Or awards\n(C) Both are of the same nationality\n(D) Both have won an international trophy with their senior national teams\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "D"
+ },
+ {
+  "id": "mantis_211",
+  "source": "Mantis-Eval",
+  "split_index": 211,
+  "category": "age estimation of objects or subjects",
+  "images": [
+   "img/m211_0.jpg",
+   "img/m211_1.jpg"
+  ],
+  "question": "Which image shows an older dog?\n(A) Image 1\n(B) Image 2\n(C) Same age for both images\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_16",
+  "source": "Mantis-Eval",
+  "split_index": 16,
+  "category": "Technological Advancements",
+  "images": [
+   "img/m016_0.jpg",
+   "img/m016_1.jpg",
+   "img/m016_2.jpg",
+   "img/m016_3.jpg"
+  ],
+  "question": "Which modern technological product appears most frequently in all the following images\uff1a , ,  and ?\n(A) Laptop computers\n(B) Mobile Phones\n(C) VR glasses\n(D) Earphones\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_157",
+  "source": "Mantis-Eval",
+  "split_index": 157,
+  "category": "Common Sense",
+  "images": [
+   "img/m157_0.jpg",
+   "img/m157_1.jpg"
+  ],
+  "question": "What's the relationship between the  and ?\n(A) Sister cities\n(B) Countries sharing a border\n(C) Members of the European Union\n(D) Teams in the World Cup\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_3",
+  "source": "Mantis-Eval",
+  "split_index": 3,
+  "category": "color of objects",
+  "images": [
+   "img/m003_0.jpg",
+   "img/m003_1.jpg"
+  ],
+  "question": "Does the shop frames  have the same color as the vending machine in ?\n(A) Yes, they are both red\n(B) Yes, they are both blue\n(C) No, they have different colors\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_24",
+  "source": "Mantis-Eval",
+  "split_index": 24,
+  "category": "material of objects",
+  "images": [
+   "img/m024_0.jpg",
+   "img/m024_1.jpg",
+   "img/m024_2.jpg"
+  ],
+  "question": "Among ,  and , what the material of objects are not shown in any of the images?\n(A) Smooth silk\n(B) Steel things\n(C) Bricks\n(D) Wooden things\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_116",
+  "source": "Mantis-Eval",
+  "split_index": 116,
+  "category": "Difference Description",
+  "images": [
+   "img/m116_0.jpg",
+   "img/m116_1.jpg",
+   "img/m116_2.jpg"
+  ],
+  "question": "Which image have different number of items compare to the other 2?\nA: image 1\nB: image 2\nC: image 3\nD: none of the above\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_0",
+  "source": "Mantis-Eval",
+  "split_index": 0,
+  "category": "number of objects",
+  "images": [
+   "img/m000_0.jpg",
+   "img/m000_1.jpg"
+  ],
+  "question": "Is there a red double-decker bus in  and ?\n(A) There is a red double-decker bus in image 1 but not image 2\n(B) There is a red double-decker bus in image 2 but not image 1\n(C) There is a red double-decker bus in both images\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_143",
+  "source": "Mantis-Eval",
+  "split_index": 143,
+  "category": "Common Sense",
+  "images": [
+   "img/m143_0.jpg",
+   "img/m143_1.jpg"
+  ],
+  "question": "Identify the common trait between  and\n(A) Both have solid surfaces\n(B) Both are classified as terrestrial planets\n(C) Both have rings made of ice and rock\n(D) Both are closer to the Sun than Earth\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_96",
+  "source": "Mantis-Eval",
+  "split_index": 96,
+  "category": "Complex Reasoning",
+  "images": [
+   "img/m096_0.jpg",
+   "img/m096_1.jpg"
+  ],
+  "question": "What is required to turn the first image into the second image?\nA: Put the pink plate on top\nB: Put the pink bowl on top of the scissor\nC: Put the scissor on top of the pink bowl\nD: none of the above\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_68",
+  "source": "Mantis-Eval",
+  "split_index": 68,
+  "category": "weight of objects",
+  "images": [
+   "img/m068_0.jpg",
+   "img/m068_1.jpg"
+  ],
+  "question": "Is the foamed plastic in image 1 heavier than the iron bar in image 2?\n(A) Object in the first image is heavier\n(B) Object in the second image is heavier\n(C) Both objects weigh the same\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_94",
+  "source": "Mantis-Eval",
+  "split_index": 94,
+  "category": "Difference Description",
+  "images": [
+   "img/m094_0.jpg",
+   "img/m094_1.jpg"
+  ],
+  "question": "Does the two images have the same type of item, and are they the same color?\nA: same color and same type of item\nB: same color but different type of item\nC: different color but same type of item\nD: different color and different type of item\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_17",
+  "source": "Mantis-Eval",
+  "split_index": 17,
+  "category": "language understanding",
+  "images": [
+   "img/m017_0.jpg",
+   "img/m017_1.jpg"
+  ],
+  "question": "Do both  and  show a place in Osaka?\n(A) Image 1 does but Image 2 not\n(B) Image 2 does but Image 1 not\n(C) Both images do\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_49",
+  "source": "Mantis-Eval",
+  "split_index": 49,
+  "category": "common sense",
+  "images": [
+   "img/m049_0.jpg",
+   "img/m049_1.jpg",
+   "img/m049_2.jpg"
+  ],
+  "question": "In the transportation methods mentioned in ,  and , which transportation is slowest as shown in all images?\n(A) Image 1\n(B) Image 2\n(C) Image 3\n(D) They are almost the same\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_59",
+  "source": "Mantis-Eval",
+  "split_index": 59,
+  "category": "time of day in images",
+  "images": [
+   "img/m059_0.jpg",
+   "img/m059_1.jpg"
+  ],
+  "question": "What time of day is depicted in each image?\n(A) Image 1 is midday, Image 2 is midnight\n(B) Image 1 is a cloudy afternoon, Image 2 is sunset\n(C) Image 1 is sunrise, Image 2 is a clear noon\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_65",
+  "source": "Mantis-Eval",
+  "split_index": 65,
+  "category": "cultural_influence",
+  "images": [
+   "img/m065_0.jpg",
+   "img/m065_1.jpg",
+   "img/m065_2.jpg"
+  ],
+  "question": "Which country can be identified in the clothing styles in each image?\n(A) Image 1 is France, Image 2 is Brazil, Image 3 is Italy\n(B) Image 1 is India, Image 2 is Spain, Image 3 is Australia\n(C) Image 1 is China, Image 2 is Mexico, Image 3 is Japan\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_37",
+  "source": "Mantis-Eval",
+  "split_index": 37,
+  "category": "cost and economic value of objects in diverse contexts",
+  "images": [
+   "img/m037_0.jpg",
+   "img/m037_1.jpg",
+   "img/m037_2.jpg"
+  ],
+  "question": "Which object is most valuable among ,  and ?\n(A) Image 1\n(B) Image 2\n(C) Image 3\n(D) They are the same\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_156",
+  "source": "Mantis-Eval",
+  "split_index": 156,
+  "category": "Common Sense",
+  "images": [
+   "img/m156_0.jpg",
+   "img/m156_1.jpg"
+  ],
+  "question": "What's the relationship between  and ?\n(A) Co-authors of a scientific paper\n(B) Co-directed a movie\n(C) Co-stars in a movie\n(D) Co-founders of a film company\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_131",
+  "source": "Mantis-Eval",
+  "split_index": 131,
+  "category": "Common Sense",
+  "images": [
+   "img/m131_0.jpg",
+   "img/m131_1.jpg"
+  ],
+  "question": "Identify the common trait between  and\n(A) They are both portable and can be carried around easily\n(B) The main functioning component of items are strings in both images\n(C) Both instructments in the images can only be played by one person at a time\n(D) The are both pretty heavy and difficult to carry around\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_170",
+  "source": "Mantis-Eval",
+  "split_index": 170,
+  "category": "Image Reasoning",
+  "images": [
+   "img/m170_0.jpg",
+   "img/m170_1.jpg",
+   "img/m170_2.jpg",
+   "img/m170_3.jpg"
+  ],
+  "question": "Which image contains a stuffed action figure toy on the grass?\n(A) Image 1\n(B) Image 2\n(C) Image 3\n(D) Image 4\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_21",
+  "source": "Mantis-Eval",
+  "split_index": 21,
+  "category": "environmental_concerns",
+  "images": [
+   "img/m021_0.jpg",
+   "img/m021_1.jpg"
+  ],
+  "question": "What environmental concerns can NOT be found in the  and ?\n(A) The factories are emitting gases thus polluting the environment\n(B) Thrownaway plastics are polluting oceans\n(C) The global warming is leading to severe drought\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_89",
+  "source": "Mantis-Eval",
+  "split_index": 89,
+  "category": "Complex Reasoning",
+  "images": [
+   "img/m089_0.jpg",
+   "img/m089_1.jpg"
+  ],
+  "question": "What is required to turn the first image into the second image?\nA: Flip the square white bowl\nC: Remove the circle white bowl\nA: Put the pink bowl on top of the white bowl\nD: None of the above\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_210",
+  "source": "Mantis-Eval",
+  "split_index": 210,
+  "category": "pattern recognition",
+  "images": [
+   "img/m210_0.jpg",
+   "img/m210_1.jpg"
+  ],
+  "question": "Are there any patterns on the bag in image 1 that match with the bag in image 2?\n(A) Yes\n(B) No\n(C) Not enough information to determine\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_142",
+  "source": "Mantis-Eval",
+  "split_index": 142,
+  "category": "Common Sense",
+  "images": [
+   "img/m142_0.jpg",
+   "img/m142_1.jpg"
+  ],
+  "question": "Find the difference between  and\n(A) Image 1 are typically larger than image 2\n(B) Image 2 can survive without a host, but image 1 cannot\n(C) Image 1 contain DNA, while image 2 only contain RNA\n(D) Image 2 are considered living organisms, but image 1 are not\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "D"
+ },
+ {
+  "id": "mantis_28",
+  "source": "Mantis-Eval",
+  "split_index": 28,
+  "category": "motion or static state of objects",
+  "images": [
+   "img/m028_0.jpg",
+   "img/m028_1.jpg",
+   "img/m028_2.jpg"
+  ],
+  "question": "Among ,  and  Are the dogs shown in each image getting down on the ground?\n(A) Yes, they do\n(B) No, in image 1, the dog is not on the ground\n(C) No, in image 2, the dog is not on the ground\n(D) No, in image 3, the dog is not on the ground\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "D"
+ },
+ {
+  "id": "mantis_207",
+  "source": "Mantis-Eval",
+  "split_index": 207,
+  "category": "material of objects",
+  "images": [
+   "img/m207_0.jpg",
+   "img/m207_1.jpg"
+  ],
+  "question": "Is the material of the forks in image 1 the same as the material of the forks in image 2?\n(A) Yes\n(B) No\n(C) Not enough information to determine\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_81",
+  "source": "Mantis-Eval",
+  "split_index": 81,
+  "category": "Difference Description",
+  "images": [
+   "img/m081_0.jpg",
+   "img/m081_1.jpg"
+  ],
+  "question": "Do we have the same number and same type of item in both images?\nA: Same number and same type of item\nB: Same number but different type of item\nC: Different number but same type of item\nD: Different number and different type of item\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "D"
+ },
+ {
+  "id": "mantis_32",
+  "source": "Mantis-Eval",
+  "split_index": 32,
+  "category": "STEM reasoning",
+  "images": [
+   "img/m032_0.jpg",
+   "img/m032_1.jpg"
+  ],
+  "question": "There are two helical spring of stiffness k and a mass m is connected to the two springs. The natural state of the springs and mass is shown in . If we put the mass the position as shown in  and then relinquish one's grip, will the mass move and what direction will it move to?\n(A) The mass won't move, it will stay static\n(B) The mass will move to left\n(C) The mass will move to right\n(D) The direction of movement can't be decided\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "C"
+ },
+ {
+  "id": "mantis_202",
+  "source": "Mantis-Eval",
+  "split_index": 202,
+  "category": "emotional_tone",
+  "images": [
+   "img/m202_0.jpg",
+   "img/m202_1.jpg"
+  ],
+  "question": "What kind of emotions do these images evoke?\n(A) Sadness\n(B) Both images, with their subjects' smiling faces and open, bright expressions, are likely to evoke feelings of cheerfulness and uplift the mood of those viewing them\n(C) Not enough information to determine\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_179",
+  "source": "Mantis-Eval",
+  "split_index": 179,
+  "category": "Image Reasoning",
+  "images": [
+   "img/m179_0.jpg",
+   "img/m179_1.jpg",
+   "img/m179_2.jpg",
+   "img/m179_3.jpg"
+  ],
+  "question": "Which image best depicts the caption 'A small black dog with a newspaper in its mouth'?\n(A) Image 1\n(B) Image 2\n(C) Image 3\n(D) Image 4\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_80",
+  "source": "Mantis-Eval",
+  "split_index": 80,
+  "category": "Difference Description",
+  "images": [
+   "img/m080_0.jpg",
+   "img/m080_1.jpg"
+  ],
+  "question": "Do we have the same number and same type of item in both images?\nA: Same number and same type of item\nB: Same number but different type of item\nC: Different number but same type of item\nD: Different number and different type of item\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_176",
+  "source": "Mantis-Eval",
+  "split_index": 176,
+  "category": "Image Reasoning",
+  "images": [
+   "img/m176_0.jpg",
+   "img/m176_1.jpg",
+   "img/m176_2.jpg",
+   "img/m176_3.jpg"
+  ],
+  "question": "Which image best depicts the caption 'A person typing on his laptop while laying in bed'?\n(A) Image 1\n(B) Image 2\n(C) Image 3\n(D) Image 4\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_12",
+  "source": "Mantis-Eval",
+  "split_index": 12,
+  "category": "emotional tone or mood in images",
+  "images": [
+   "img/m012_0.jpg",
+   "img/m012_1.jpg",
+   "img/m012_2.jpg"
+  ],
+  "question": "Among ,  and , which image shows a different mood of character from the others?\n(A) Image 1\n(B) Image 2\n(C) Image 3\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_84",
+  "source": "Mantis-Eval",
+  "split_index": 84,
+  "category": "Logical Reasoning",
+  "images": [
+   "img/m084_0.jpg",
+   "img/m084_1.jpg"
+  ],
+  "question": "Do we have the same number and same type of item in both images?\nA: Same number and same type of item\nB: Same number but different type of item\nC: Different number but same type of item\nD: Different number and different type of item\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   ":",
+   ":",
+   ":",
+   ":"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_169",
+  "source": "Mantis-Eval",
+  "split_index": 169,
+  "category": "Image Reasoning",
+  "images": [
+   "img/m169_0.jpg",
+   "img/m169_1.jpg",
+   "img/m169_2.jpg",
+   "img/m169_3.jpg"
+  ],
+  "question": "Which Zebra has only a single leg?\n(A) Image 1\n(B) Image 2\n(C) Image 3\n(D) Image 4\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_50",
+  "source": "Mantis-Eval",
+  "split_index": 50,
+  "category": "artistic_styles",
+  "images": [
+   "img/m050_0.jpg",
+   "img/m050_1.jpg"
+  ],
+  "question": "What artistic styles are depicted in the images and how are they different?\n(A) Image 1 is a watercolor painting, and Image 2 is a digital painting\n(B) Image 1 is pixel art, and Image 2 is digital painting\n(C) Image 1 is a charcoal sketch, and Image 2 is pixel art\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_41",
+  "source": "Mantis-Eval",
+  "split_index": 41,
+  "category": "astronomical phenomena visible or inferred in images",
+  "images": [
+   "img/m041_0.jpg",
+   "img/m041_1.jpg",
+   "img/m041_2.jpg"
+  ],
+  "question": "In ,  and , which image shows solar eclipse?\n(A) image 1\n(B) image 2\n(C) image 3\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C"
+  ],
+  "answer": "A"
+ },
+ {
+  "id": "mantis_145",
+  "source": "Mantis-Eval",
+  "split_index": 145,
+  "category": "Common Sense",
+  "images": [
+   "img/m145_0.jpg",
+   "img/m145_1.jpg"
+  ],
+  "question": "What is similar between  and ?\n(A) Part of the plant they are derived from\n(B) Vitamin C content\n(C) Both are typically red\n(D) Both grow on trees\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_31",
+  "source": "Mantis-Eval",
+  "split_index": 31,
+  "category": "STEM reasoning",
+  "images": [
+   "img/m031_0.jpg",
+   "img/m031_1.jpg",
+   "img/m031_2.jpg"
+  ],
+  "question": "How many hydroxyl group -OH are there totally in all images  ?\n(A) 4\n(B) 3\n(C) 5\n(D) 2\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "B"
+ },
+ {
+  "id": "mantis_191",
+  "source": "Mantis-Eval",
+  "split_index": 191,
+  "category": "Image Reasoning",
+  "images": [
+   "img/m191_0.jpg",
+   "img/m191_1.jpg",
+   "img/m191_2.jpg",
+   "img/m191_3.jpg"
+  ],
+  "question": "Which image best depicts the caption 'A small child cooking macaroni and cheese while holding a bottle of pepper'?\n(A) Image 1\n(B) Image 2\n(C) Image 3\n(D) Image 4\nAnswer with the option's letter from the given choices directly.",
+  "choices": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "answer": "B"
+ }
+]

@@ -1,0 +1,46 @@
+[project]
+name = "cvip2026-tutorials"
+version = "0.1.0"
+description = "Hands-on notebooks for two CVIP 2026 tutorials: token compression for multi-image VLMs (SIEVE) and VLM representations for facial demorphing; CPU-only"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "torch>=2.9,<2.10",
+    "torchvision>=0.24,<0.25",
+    "transformers==5.15.0",
+    "accelerate>=1.10",
+    "diffusers==0.36.0",
+    "pillow>=10",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scipy>=1.11",
+    "matplotlib>=3.9",
+    "opencv-python-headless>=4.9",
+    "dlib-bin>=19.24",
+    "omegaconf>=2.3",
+    "pyyaml>=6",
+    "huggingface-hub>=1.0",
+    "ipykernel>=6.29",
+    "jupyterlab>=4.2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["sieve_lab", "demorph_lab"]
+
+# CPU-only PyTorch wheels (~200 MB instead of ~2.5 GB of CUDA libraries)
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+# The tutorials target Linux on x86-64; resolving for that platform only picks the "+cpu" wheels.
+[tool.uv]
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
