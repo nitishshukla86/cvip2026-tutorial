@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CVIP 2026 Tutorial: Efficient Multi-Image VLMs and MLLM Demorphing</title>
-<meta name="description" content="Slides, notebooks and code for the CVIP 2026 tutorial: token compression for multi-image vision-language models (SIEVE) and MLLM representations for facial demorphing.">
+<title>CVIP 2026 Tutorial: Efficient Multi-Image VLMs and MLLM Representations for Facial Demorphing</title>
+<meta name="description" content="CVIP 2026 tutorial materials on token compression for multi-image vision-language models and multimodal large language model representations for facial demorphing.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -163,7 +163,7 @@ pre .c{color:#8b9bb4}
 <nav class="top"><div class="nav-inner">
   <a class="brand" href="#"><span class="dot">CVIP 2026</span> Tutorial</a>
   <div class="nav-links">
-    <a href="#sieve">Multi-Image VLMs</a><a href="#demorph">Face Demorphing</a><a href="#setup">Setup</a><a href="#cite">Citation</a>
+    <a href="#sieve">Multi-Image VLMs</a><a href="#demorph">Facial Demorphing</a><a href="#setup">Setup</a><a href="#cite">Citation</a>
     <a class="nav-gh" href="https://github.com/nitishshukla86/cvip2026-tutorial">Code</a>
   </div></div></nav>
 <div class="wrap">
@@ -171,13 +171,13 @@ pre .c{color:#8b9bb4}
 <header><div class="blobs" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
   <h1>Efficient Multi-Image VLMs and MLLM Representations for Facial Demorphing</h1>
   <p class="sub">A tutorial at <b>CVIP 2026</b>, NIT Calicut, <b>December 9, 2026</b>.
-  Slides, notebooks and code for both parts; all notebooks run on a CPU.</p>
+  Tutorial materials include slides, code, and notebooks that run on a CPU.</p>
   <p class="authors">Nitish Shukla &nbsp; Arun Ross</p>
   <p class="affil">Michigan State University</p>
   <div class="links">
     <a href="https://github.com/nitishshukla86/cvip2026-tutorial"><svg class="ic" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg> Code</a>
     <a href="#sieve">Part I &middot; Multi-Image VLMs</a>
-    <a href="#demorph">Part II &middot; Face Demorphing</a>
+    <a href="#demorph">Part II &middot; Facial Demorphing</a>
     <a href="#setup">Setup</a>
   </div>
 </header>
@@ -185,20 +185,20 @@ pre .c{color:#8b9bb4}
 
 <div class="part" id="sieve">Part I</div>
 <h2>Efficient Multi-Image VLMs: Token Compression under a Fixed Budget</h2>
-<p class="lead">Visual tokens account for most of the prefill cost of a vision&ndash;language model, and
-multi-image prompts multiply that cost. We quantify it across decoder depth and review single-image
-token-reduction methods that operate before and within the decoder. We then turn to multi-image prompts,
-where the budget must also be divided across images and early-layer attention reflects image position
-rather than the query.</p>
-<p>We conclude with <b>SIEVE</b>, a training-free method that pools each image before the decoder, then
-scores tokens, allocates equal per-image quotas, and merges discarded tokens within each image at a few
-later layers, all within a single forward pass.</p>
+<p class="lead">Visual tokens account for most of the prefill cost in vision&ndash;language models (VLMs), and
+prompts with multiple images increase this cost. We quantify prefill cost across decoder layers and
+review single-image token reduction methods that operate before and within the decoder. For
+multi-image prompts, we examine how to allocate a fixed token budget across images and how image
+position biases early-layer attention scores used to estimate query relevance.</p>
+<p><b>SIEVE</b> reduces visual tokens in a single forward pass without additional training. It first
+pools each image's visual tokens before decoding. At selected decoder layers, it scores tokens,
+retains an equal number per image, and merges unselected tokens into retained tokens from the same image.</p>
 <figure class="wide"><img src="assets/sieve_teaser.jpg" alt="Overview of SIEVE" loading="lazy">
 <figcaption><b>Overview of SIEVE.</b> <b>(a)</b> Query-relevant attention concentrates in later decoder layers,
 and early global rankings follow image position. <b>(b)</b> Component contributions at a 6.25% budget,
-averaged over five benchmarks. <b>(c)</b> At a 12.5% budget, SIEVE leads on five multi-image benchmarks.
-<b>(d)</b> SIEVE selects equal per-image quotas and merges discarded tokens within each image; colors denote
-the absorbing tokens.</figcaption></figure>
+averaged over five benchmarks. <b>(c)</b> At a 12.5% token budget, SIEVE achieves the highest scores among the evaluated methods on five multi-image benchmarks.
+<b>(d)</b> SIEVE retains an equal number of tokens per image and merges unselected tokens into retained
+tokens from the same image. Colors identify the retained tokens that receive the merged tokens.</figcaption></figure>
 <div class="links left">
   <a href="https://github.com/nitishshukla86/cvip2026-tutorial/blob/main/slides/SIEVE_tutorial.pdf">Slides (PDF)</a>
   <a href="https://github.com/nitishshukla86/cvip2026-tutorial/raw/main/slides/SIEVE_tutorial.pptx">Slides (PPTX)</a>
@@ -209,19 +209,20 @@ the absorbing tokens.</figcaption></figure>
 
 <div class="part" id="demorph">Part II</div>
 <h2>MLLM Representations for Facial Demorphing</h2>
-<p class="lead">A face morph combines two identities into a single image that a face matcher accepts as
-either contributor. Reference-free demorphing recovers both contributing faces from the morph alone. We
-formulate demorphing as conditional denoising, compare conditioning signals&mdash;text, visual embeddings,
-and the hidden states of a multimodal large language model (MLLM)&mdash;and analyze why MLLM hidden states
-are effective: they separate morphs from bona fide faces, are consistent with face-matcher geometry, and can
-be steered through the prompt.</p>
-<p>Reconstructions are evaluated with <b>Hungarian matching</b> between outputs and parents,
-<b>restoration accuracy</b> at a fixed false match rate, and <b>rank-1 retrieval</b> over a gallery.</p>
+<p class="lead">A facial morph combines two source face images into a single image that can
+match either contributing identity in a face recognition system. Reference-free demorphing aims to
+reconstruct both source face images from the morph alone. We formulate the task as conditional denoising
+and compare three conditioning signals: text, visual embeddings, and hidden states from a multimodal
+large language model (MLLM). We examine how these hidden states distinguish morphed from bona fide
+face images, how their representation geometry aligns with that of a face matcher, and how they vary with
+the prompt.</p>
+<p>We use <b>Hungarian matching</b> to pair reconstructed face images with their corresponding source images and report
+<b>restoration accuracy</b> at a fixed false match rate and <b>rank-1 retrieval</b> against a face gallery.</p>
 <div class="pair">
-  <figure><img src="assets/demorph_denoising.gif" alt="The morph and the condition enter the U-Net at every step while two faces emerge from noise" loading="lazy">
-  <figcaption><b>Conditional denoising.</b> Fifty sampling steps from noise to two faces, conditioned on the morph and on the MLLM hidden states at every step.</figcaption></figure>
-  <figure><img src="assets/demorph_conditioning.jpg" alt="Three ways to condition the denoiser: text, visual embeddings, multimodal embeddings" loading="lazy">
-  <figcaption><b>Conditioning signals.</b> Text, visual embeddings, and MLLM hidden states as the condition of the denoiser.</figcaption></figure>
+  <figure><img src="assets/demorph_denoising.gif" alt="The U-Net uses the morph and MLLM hidden states at each denoising step to reconstruct two face images from noise" loading="lazy">
+  <figcaption><b>Conditional denoising.</b> The model reconstructs two face images from noise over 50 sampling steps, using the morph and MLLM hidden states as conditioning inputs at each step.</figcaption></figure>
+  <figure><img src="assets/demorph_conditioning.jpg" alt="Comparison of text, visual embeddings, and MLLM hidden states as denoiser inputs" loading="lazy">
+  <figcaption><b>Conditioning signals.</b> The denoiser is evaluated with text, visual embeddings, and MLLM hidden states as conditioning signals.</figcaption></figure>
 </div>
 <div class="links left">
   <a href="https://github.com/nitishshukla86/cvip2026-tutorial/blob/main/slides/MLLM_demorphing_tutorial.pdf">Slides (PDF)</a>
@@ -231,21 +232,20 @@ be steered through the prompt.</p>
 </div>
 
 <h2 id="setup">Setup</h2>
-<p class="lead">A single environment, managed with <a href="https://docs.astral.sh/uv/">uv</a>, runs both
-notebooks on Linux (x86-64) without a GPU. Python and the pinned package versions are installed into a local
-<code>.venv</code>.</p>
-<pre><span class="c"># 1. install uv</span>
+<p class="lead">Both notebooks run on Linux (x86-64) without a GPU. Use <a href="https://docs.astral.sh/uv/">uv</a>
+to provision Python and install the pinned dependencies in a local virtual environment (<code>.venv</code>).</p>
+<pre><span class="c"># 1. Install uv</span>
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
-<span class="c"># 2. get the code and create the environment</span>
+<span class="c"># 2. Clone the repository and create the environment</span>
 git clone https://github.com/nitishshukla86/cvip2026-tutorial.git sieve_lab_tutorial
 cd sieve_lab_tutorial &amp;&amp; uv sync
 
-<span class="c"># 3. download the models once</span>
+<span class="c"># 3. Download the model files</span>
 uv run hf download Qwen/Qwen3.5-0.8B
 uv run python -m demorph_lab.download
 
-<span class="c"># 4. open the notebooks</span>
+<span class="c"># 4. Launch JupyterLab</span>
 uv run jupyter lab</pre>
 
 <h2 id="cite">Citation</h2>
