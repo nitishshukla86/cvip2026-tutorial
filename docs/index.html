@@ -50,8 +50,6 @@ header h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.12;font-weight:700;le
 .links a{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;font-weight:600;font-size:.95rem;
   background:#fff;border:1px solid var(--line);color:var(--ink);box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
 .links a:hover{transform:translateY(-2px)}
-.links a:first-child{background:var(--ink);color:#fff;border-color:var(--ink)}
-.links a:first-child:hover{box-shadow:0 14px 28px -8px rgba(15,23,42,.45)}
 
 /* stats */
 .tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin:56px 0 8px}
@@ -136,8 +134,6 @@ footer{margin-top:96px;border-top:1px solid var(--line);padding:36px 0 8px;font-
 .part{font-family:'Space Grotesk',sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
   background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin:84px 0 -70px}
 .links.left{justify-content:flex-start;margin:22px 0 6px}
-.links.left a:first-child{background:#fff;color:var(--ink);border-color:var(--line)}
-.links.left a:first-child:hover{box-shadow:var(--shadow)}
 .tiles.four{grid-template-columns:repeat(4,1fr)}
 @media(max-width:900px){.tiles.four{grid-template-columns:repeat(2,1fr)}}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -152,8 +148,8 @@ pre .c{color:#8b9bb4}
 <header><div class="blobs" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
   <h1>Efficient Multi-Image VLMs and MLLM Representations for Facial Demorphing</h1>
   <div class="links">
-  <a href="https://raw.githubusercontent.com/nitishshukla86/cvip2026-tutorial/main/slides/CVIP2026_tutorial.pdf"><span class="fa-solid fa-file-pdf" aria-hidden="true"></span> Slides (PDF)</a>
-  <a href="https://raw.githubusercontent.com/nitishshukla86/cvip2026-tutorial/main/slides/CVIP2026_tutorial.pptx"><span class="fa-solid fa-file-powerpoint" aria-hidden="true"></span> Slides (PPTX)</a>
+  <a href="slides/CVIP2026_tutorial.pdf"><span class="fa-solid fa-file-pdf" aria-hidden="true"></span> Slides (PDF)</a>
+  <a href="slides/CVIP2026_tutorial.html"><span class="fa-solid fa-file-powerpoint" aria-hidden="true"></span> Slides (PPTX)</a>
   <a href="notebooks/CVIP2026_handson.html"><span class="fa-solid fa-book-open" aria-hidden="true"></span> Notebook</a>
 </div>
   <div class="hero-logos">
@@ -183,8 +179,8 @@ averaged over five benchmarks. <b>(c)</b> At a 12.5% token budget, SIEVE achieve
 <b>(d)</b> SIEVE retains an equal number of tokens per image and merges unselected tokens into retained
 tokens from the same image. Colors identify the retained tokens that receive the merged tokens.</figcaption></figure>
 <div class="links left">
-  <a href="https://raw.githubusercontent.com/nitishshukla86/cvip2026-tutorial/main/slides/SIEVE_tutorial.pdf"><span class="fa-solid fa-file-pdf" aria-hidden="true"></span> Slides (PDF)</a>
-  <a href="https://raw.githubusercontent.com/nitishshukla86/cvip2026-tutorial/main/slides/SIEVE_tutorial.pptx"><span class="fa-solid fa-file-powerpoint" aria-hidden="true"></span> Slides (PPTX)</a>
+  <a href="slides/SIEVE_tutorial.pdf"><span class="fa-solid fa-file-pdf" aria-hidden="true"></span> Slides (PDF)</a>
+  <a href="slides/SIEVE_tutorial.html"><span class="fa-solid fa-file-powerpoint" aria-hidden="true"></span> Slides (PPTX)</a>
   <a href="notebooks/SIEVE_handson.html"><span class="fa-solid fa-book-open" aria-hidden="true"></span> Notebook</a>
   <a href="https://nitishshukla86.github.io/SIEVE/"><span class="fa-solid fa-external-link-alt" aria-hidden="true"></span> Project website</a>
 </div>
@@ -207,8 +203,8 @@ the prompt.</p>
   <figcaption><b>Conditioning signals.</b> The denoiser is evaluated with text, visual embeddings, and MLLM hidden states as conditioning signals.</figcaption></figure>
 </div>
 <div class="links left">
-  <a href="https://raw.githubusercontent.com/nitishshukla86/cvip2026-tutorial/main/slides/MLLM_demorphing_tutorial.pdf"><span class="fa-solid fa-file-pdf" aria-hidden="true"></span> Slides (PDF)</a>
-  <a href="https://raw.githubusercontent.com/nitishshukla86/cvip2026-tutorial/main/slides/MLLM_demorphing_tutorial.pptx"><span class="fa-solid fa-file-powerpoint" aria-hidden="true"></span> Slides (PPTX)</a>
+  <a href="slides/MLLM_demorphing_tutorial.pdf"><span class="fa-solid fa-file-pdf" aria-hidden="true"></span> Slides (PDF)</a>
+  <a href="slides/MLLM_demorphing_tutorial.html"><span class="fa-solid fa-file-powerpoint" aria-hidden="true"></span> Slides (PPTX)</a>
   <a href="notebooks/Demorphing_handson.html"><span class="fa-solid fa-book-open" aria-hidden="true"></span> Notebook</a>
 </div>
 
