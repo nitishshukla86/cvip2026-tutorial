@@ -26,6 +26,17 @@ img{max-width:100%}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px 40px}
 
 
+nav.top{position:fixed;inset:0 0 auto;z-index:50;background:rgba(248,250,252,.92);
+  border-bottom:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav-inner{max-width:1080px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.nav-brand{font-family:'Space Grotesk',sans-serif;font-weight:700;color:var(--ink)}
+.nav-links{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap}
+.nav-links a{color:var(--ink-soft);font-size:.92rem;font-weight:600}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--acc)}
+#sieve,#demo,#demorph{scroll-margin-top:76px}
+@media(max-width:600px){.nav-brand{display:none}.nav-inner{justify-content:center;padding:12px 14px}.nav-links{justify-content:center;gap:4px 15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
 /* hero */
 header{position:relative;padding:84px 0 40px;text-align:center}
 .blobs{position:absolute;inset:0 -50vw;overflow:hidden;pointer-events:none;z-index:-1}
@@ -193,6 +204,16 @@ pre .c{color:#8b9bb4}
 </style>
 </head>
 <body>
+<nav class="top" aria-label="Tutorial sections">
+  <div class="nav-inner">
+    <span class="nav-brand">CVIP 2026 Tutorial</span>
+    <div class="nav-links">
+      <a href="#sieve">Part I: SIEVE</a>
+      <a href="#demo">SIEVE Demo</a>
+      <a href="#demorph">Part II: Demorphing</a>
+    </div>
+  </div>
+</nav>
 <div class="wrap">
 
 <header><div class="blobs" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
