@@ -144,7 +144,15 @@ footer{margin-top:96px;border-top:1px solid var(--line);padding:36px 0 8px;font-
 
 /* tutorial page additions, same tokens */
 .part{font-family:'Space Grotesk',sans-serif;font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
-  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin:84px 0 -70px}
+  color:var(--part-accent);margin:0 0 14px}
+.tutorial-part{margin:32px 0 0;padding:clamp(16px,4vw,36px);border:1px solid var(--part-border);
+  border-radius:var(--radius);background:linear-gradient(155deg,var(--part-tint),var(--surface) 82%)}
+.tutorial-part > h2{margin-top:0}
+.tutorial-part h2::before{background:var(--part-gradient)}
+.tutorial-part.sieve{--part-tint:#f1ebff;--part-border:#e0d3f9;--part-accent:#6d3db5;
+  --part-gradient:linear-gradient(90deg,#8b5cf6,#6366f1)}
+.tutorial-part.demorph{--part-tint:#e9f3ff;--part-border:#d2e4f8;--part-accent:#215fa7;
+  --part-gradient:linear-gradient(90deg,#3b82f6,#0891b2)}
 .links.left{justify-content:flex-start;margin:22px 0 6px}
 .tiles.four{grid-template-columns:repeat(4,1fr)}
 @media(max-width:900px){.tiles.four{grid-template-columns:repeat(2,1fr)}}
@@ -233,8 +241,9 @@ pre .c{color:#8b9bb4}
 </header>
 
 
-<div class="part" id="sieve">Part I</div>
-<h2>Efficient Multi-Image VLMs: depth aware token compression</h2>
+<section class="tutorial-part sieve" id="sieve" aria-labelledby="sieve-title">
+<div class="part">Part I</div>
+<h2 id="sieve-title">Efficient Multi-Image VLMs: depth aware token compression</h2>
 <p class="lead">Visual tokens account for most of the prefill cost in vision&ndash;language models (VLMs), and
 prompts with multiple images increase this cost. We quantify prefill cost across decoder layers and
 review single-image token reduction methods that operate before and within the decoder. For
@@ -464,8 +473,11 @@ tokens from the same image. Colors identify the retained tokens that receive the
 })();
 </script>
 
-<div class="part" id="demorph">Part II</div>
-<h2>MLLM Representations for Facial Demorphing</h2>
+</section>
+
+<section class="tutorial-part demorph" id="demorph" aria-labelledby="demorph-title">
+<div class="part">Part II</div>
+<h2 id="demorph-title">MLLM Representations for Facial Demorphing</h2>
 <p class="lead">A facial morph combines two source face images into a single image that can
 match either contributing identity in a face recognition system. Reference-free demorphing aims to
 reconstruct both source face images from the morph alone. We formulate the task as conditional denoising
@@ -486,6 +498,8 @@ the prompt.</p>
   <a target="_blank" rel="noopener noreferrer" href="slides/MLLM_demorphing_tutorial.html"><span class="fa-solid fa-file-powerpoint" aria-hidden="true"></span> Slides (PPTX)</a>
   <a target="_blank" rel="noopener noreferrer" href="notebooks/Demorphing_handson.html"><span class="fa-solid fa-book-open" aria-hidden="true"></span> Notebook</a>
 </div>
+
+</section>
 
 <h2 id="cite">Citation</h2>
 <pre>@article{sieve,
