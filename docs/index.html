@@ -75,10 +75,8 @@ li{margin:8px 0}
 /* figures */
 figure{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);margin:34px 0 8px}
 figure img{width:100%;display:block;border-radius:10px}
-figure.wide{width:min(1200px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}
 figcaption{font-size:.88rem;color:var(--ink-faint);margin-top:12px;padding:0 6px}
 figcaption b{color:var(--ink-soft)}
-figure.wide figcaption{max-width:1032px;margin-left:auto;margin-right:auto}
 
 /* chart */
 .chart-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px 14px;box-shadow:var(--shadow);margin:26px 0}
@@ -177,7 +175,7 @@ position biases early-layer attention scores used to estimate query relevance.</
 <p><b>SIEVE</b> reduces visual tokens in a single forward pass without additional training. It first
 pools each image's visual tokens before decoding. At selected decoder layers, it scores tokens,
 retains an equal number per image, and merges unselected tokens into retained tokens from the same image.</p>
-<figure class="wide"><img src="assets/sieve_teaser.jpg" alt="Overview of SIEVE" loading="lazy">
+<figure><img src="assets/sieve_teaser.jpg" alt="Overview of SIEVE" loading="lazy">
 <figcaption><b>Overview of SIEVE.</b> <b>(a)</b> Query-relevant attention concentrates in later decoder layers,
 and early global rankings follow image position. <b>(b)</b> Component contributions at a 6.25% budget,
 averaged over five benchmarks. <b>(c)</b> At a 12.5% token budget, SIEVE achieves the highest scores among the evaluated methods on five multi-image benchmarks.
